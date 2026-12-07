@@ -1,0 +1,19 @@
+# nonprofit-deadline-reminders-reminder-nonprofit-python-m
+
+> Schedule nonprofit deadline reminders with typed Python models and a tested queue workflow.
+
+## What this repository proves
+
+User outcome: A tested Python boundary for choosing and publishing donor, volunteer, and campaign deadline reminders.
+Use case: nonprofit-reminder-scheduler
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `client.create_queue`
+
+Infrai capabilities used: queue.create, queue.publish, cron.create
+Runnable entry points: see README.md
+Verification sources: `tests/test_reminder_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
